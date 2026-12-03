@@ -1,6 +1,5 @@
 
-/* MASTER CSS */
-
+/*MASTER CSS*/
 
 /* =========================================
    SHARED STYLES
@@ -96,10 +95,79 @@ h1 {
 
 
 /* =========================================
-   INDEX / HOME PAGE
+   PRODUCTS PAGE
 ========================================= */
 
-/* Process */
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.product {
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product h3 {
+    margin: 10px 0 5px;
+}
+
+.product p {
+    margin: 5px 0;
+}
+
+
+/* =========================================
+   ABOUT PAGE
+========================================= */
+
+.about-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.about img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: cover;
+    justify-self: center;
+}
+
+.about h3 {
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: normal;
+    margin: 0;
+}
+
+.about p {
+    margin: 5px 0;
+}
+
+
+/* =========================================
+   INDEX PAGE
+========================================= */
 
 .process-list {
     display: grid;
@@ -182,77 +250,6 @@ h1 {
 
 
 /* =========================================
-   PRODUCTS PAGE
-========================================= */
-
-.product-list {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 25px;
-}
-
-.product {
-    text-align: center;
-}
-
-.product img {
-    width: 100%;
-    height: 180px;
-    object-fit: contain;
-}
-
-.product h3 {
-    margin: 10px 0 5px;
-}
-
-.product p {
-    margin: 5px 0;
-}
-
-
-/* =========================================
-   ABOUT PAGE
-========================================= */
-
-.about-list {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 25px;
-    max-width: 1000px;
-    margin: 40px auto;
-    padding: 0 20px;
-}
-
-.about {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-}
-
-.about img {
-    width: 100%;
-    max-width: 350px;
-    height: auto;
-    object-fit: cover;
-    justify-self: center;
-}
-
-.about h3 {
-    font-size: 18px;
-    line-height: 1.6;
-    font-weight: normal;
-    margin: 0;
-}
-
-.about p {
-    margin: 5px 0;
-}
-
-
-/* =========================================
    GALLERY PAGE
 ========================================= */
 
@@ -276,6 +273,122 @@ h1 {
 /* =========================================
    CONTACT PAGE
 ========================================= */
+
+/* Contact Page Navigation */
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F08683;
+    padding: 5px 30px;
+}
+
+.top-bar .logo {
+    width: 75px;
+    height: auto;
+}
+
+.top-bar .buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    flex: 1;
+}
+
+.top-bar .buttons a {
+    background-color: #65B445;
+    color: white;
+    text-decoration: none;
+    padding: 7px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    border: 2px solid #539637;
+}
+
+.top-bar .buttons a:hover {
+    background-color: #4F9835;
+}
+
+/* Contact Banner */
+
+.contact-banner {
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: black;
+    padding: 20px 15px;
+}
+
+.contact-banner h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+.contact-banner p {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Contact Information and Store Photo */
+
+.contact-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 5%;
+    min-height: 270px;
+    background-color: white;
+}
+
+.contact-info {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contact-info section {
+    margin-bottom: 0px;
+}
+
+.contact-info section:last-child {
+    grid-column: 1 / -1;
+}
+
+.contact-info section:nth-child(5),
+.contact-info section:last-child {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.contact-info h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.8;
+}
+
+.contact-image {
+    flex: 0 0 35%;
+    text-align: center;
+}
+
+.contact-image img {
+    width: 100%;
+    max-width: 300px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Contact Form */
 
 .form-group {
     margin-bottom: 15px;
@@ -309,7 +422,77 @@ input[type="text"],
     font-weight: bold;
 }
 
+/* =========================================
+   ORDER MY GEAR PAGE
+========================================= */
 
+.title-omg {
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: black;
+}
+
+.title-omg h1 {
+    margin-bottom: 5px;
+}
+
+.title-omg h2 {
+    margin-top: 0;
+}
+
+.omg-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.omg-button .button {
+    background-color: #E12726;
+    text-align: center;
+    padding: 18px 35px;
+    min-width: 300px;
+    font-size: 20px;
+}
+
+.omg-button .button:hover {
+    background-color: #C91F1E;
+}
+
+.omg-button .button::after {
+    content: " →";
+}
+
+/* =========================================
+   CUSTOM QUOTE PAGE
+========================================= */
+
+.my-box section {
+    margin-bottom: 25px;
+}
+
+.my-box h4 {
+    margin-bottom: 10px;
+}
+
+.my-box .form-group {
+    margin-bottom: 15px;
+}
+
+.my-box input {
+    width: 100%;
+}
+.my-box {
+    width: 80%;
+    height: auto;
+    background-color: #f2f2f2f2;
+    border: 4px solid gray;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
 /* =========================================
    FOOTER
 ========================================= */
@@ -371,6 +554,20 @@ footer a {
     margin-bottom: 8px;
 }
 
+.footer-links ul {
+    padding: 0;
+    list-style: none;
+}
+
+.footer-links a {
+    color: black;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
 /* Certifications */
 
 .footer-certifications {
@@ -384,6 +581,7 @@ footer a {
     max-width: 170px;
     width: 100%;
     height: auto;
+    object-fit: contain;
 }
 
 
@@ -409,10 +607,10 @@ footer a {
 
 
 /* =========================================
-   MOBILE STYLES (750px)
+   MOBILE STYLES (700px)
 ========================================= */
 
-@media (max-width: 750px) {
+@media (max-width: 700px) {
 
     /* Shared Mobile Styles */
 
@@ -439,7 +637,7 @@ footer a {
         position: absolute;
         top: 100%;
         right: 0;
-        width: 35%;
+        width: 200px;
         background-color: transparent;
         gap: 10px;
         padding: 15px 0;
@@ -459,7 +657,8 @@ footer a {
     }
 
     nav ul li {
-        width: 35%;
+        width: 100%;
+        box-sizing: border-box;
         text-align: center;
     }
 
@@ -496,8 +695,8 @@ footer a {
     /* Home Page */
 
     .process {
-        gap: 30px;
-        padding: 0 15px;
+        text-align: center;
+        padding: 0;
     }
 
     .process-list {
@@ -506,7 +705,7 @@ footer a {
         gap: 15px;
     }
 
-    .process img {
+    .process-list img {
         max-width: 300px;
     }
 
@@ -527,7 +726,69 @@ footer a {
     .about img {
         max-width: 300px;
     }
+    /* Carousel */
+    .carousel {
+        position: relative;
+        width: 100%;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
 
+    .carousel img {
+        display: block;
+        width: 100%;
+        max-width:100%;
+        height: auto;
+    }
+    /* Contact Page */
+
+    .top-bar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .top-bar .buttons {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .top-bar .buttons a {
+        padding: 8px 12px;
+    }
+
+    .contact-banner h1 {
+        font-size: 42px;
+    }
+
+    .contact-content {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .contact-image {
+        flex: 1;
+    }
+
+    .contact-image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    .contact-info {
+        grid-template-columns: 1fr;
+    }   
+
+    .contact-info section:last-child {
+        grid-column: auto;
+    }
 
     /* Gallery Page */
 
@@ -535,7 +796,18 @@ footer a {
         columns: 2;
         column-gap: 4px;
     }
-
+    
+    /* Custom Quote Page */
+.my-box {
+    width: 100%;
+    max-width: 800px;
+    min-height: 500px;
+    background-color: #f2f2f2;
+    border: 4px solid gray;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
 
     /* Footer */
 
