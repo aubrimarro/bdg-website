@@ -630,7 +630,14 @@ footer a {
     .menu-button {
         display: block;
     }
-
+   .button {
+       display: block;
+       width: 100%;
+       max-width: 900px;
+       box-sizing: border-box;
+       margin: 20px auto;
+       text-align: center;
+   }
     nav ul {
         display: flex;
         flex-direction: column;
