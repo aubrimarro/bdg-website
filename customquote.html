@@ -38,24 +38,29 @@
     </header>
     
     <main>
-        <div class="my-box">
+        <form class="my-box" id="quoteForm">
+            <div id="successMessage" style="display: none;">
+            <h3>Thank You!</h3>
+            <p>Your custom quote request has been submitted successfully. 
+                We will be in touch soon!</p>
+            </div>
             <section>
                 <h4>Contact Information:</h4>
                 <div class="form-group">
                     <label for="Name">Name:</label>
-                        <input type="text" id="Name" name="Name" placeholder="e.g., James Smith">
+                        <input type="text" id="Name" name="Name" placeholder="e.g., James Smith" required>
                 </div>
                 <div class="form-group">
                     <label for="Email">Email:</label>
-                        <input type="email" id="Email" name="Email" placeholder="e.g., jsmith@outlook.com">
+                        <input type="email" id="Email" name="Email" placeholder="e.g., jsmith@outlook.com" required>
                 </div>
                 <div class="form-group">
                     <label for="tel">Phone Number #:</label>
-                        <input type="tel" id="tel" name="tel" placeholder="(xxx)-xxx-xxxx">
+                        <input type="tel" id="tel" name="tel" placeholder="(xxx)-xxx-xxxx" required>
                 </div>
                 <div class="form-group">
                     <label for="Org">Business/Organization</label>
-                        <input type="text" id="Org" name="Org" placeholder="e.g., Restaurant, Bar, Cafe, etc. ">
+                        <input type="text" id="Org" name="Org" placeholder="e.g., Restaurant, Bar, Cafe, etc. " required>
                 </div>
             </section>
             <section>
@@ -156,7 +161,7 @@
             <button type="submit" class="custom-button">
                 Request My Custom Quote
             </button>
-        </div>    
+        </form>    
     </main>
     <footer>
     <div class="footer-content">
