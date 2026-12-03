@@ -42,3 +42,19 @@ previousButton.addEventListener("click", function () {
 
   carouselImage.src = images[currentImage];
 });
+
+
+const quoteForm = document.getElementById("quoteForm");
+const successMessage = document.getElementById("successMessage");
+
+quoteForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    successMessage.style.display = "block";
+    quoteForm.reset();
+
+    successMessage.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+});
